@@ -10,12 +10,12 @@ public class hey_song {
         long whole = (long) (4 * beatLength * 1000);
         long wholeplus1 = (long) (5 * beatLength * 1000);
         long hey = (long) (3.5 * beatLength * 1000);
-        long half = (long) (2 * beatLength * 1000);
+        // long half = (long) (2 * beatLength * 1000);
         long one_and_a_half = (long) (1.5 * beatLength * 1000);
         long dotted_half = (long) (3 * beatLength * 1000);
         long quarter = (long) (beatLength * 1000);
         long eighth = (long) (beatLength * 1000 / 2);
-        long sixteenth = (long) (beatLength * 1000 / 4);
+        // long sixteenth = (long) (beatLength * 1000 / 4);
         try {
             tone.tone((int) 311.13, (int)hey);
             tone.tone((int) 311.13, (int)eighth);
